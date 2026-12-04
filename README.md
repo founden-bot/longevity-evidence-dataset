@@ -38,6 +38,10 @@ Disclosure: Longevity Review earns a referral commission from some of the seller
 
 The files are refreshed from the site's data when grades, trials or prices change. Trials were last reviewed on 30 November 2026; each price row carries its own read date.
 
+## Cite
+
+Longevity Review (2026). Longevity intervention evidence grades, completed human trials, and US self-order blood test prices [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24819271
+
 ## License
 
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Use it for anything, including commercially, with credit to "Longevity Review (longevityfrontier.co)" and a link back.
