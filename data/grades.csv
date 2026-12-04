@@ -1,0 +1,8 @@
+grade,label,certainty,meaning
+G1,Proven in humans,High to moderate certainty,"Human randomized trials show benefit on a hard clinical outcome (mortality, disease) or a trial-validated surrogate. The highest bar, and one very little clears for lifespan itself."
+G2,Human-proven on markers,Moderate to low certainty,"Human trials show benefit, but only on a biomarker or short-term function, not a validated surrogate for a hard outcome. Real human data, incomplete claim."
+G3,Human signal,Low certainty,"The human evidence is observational only, and has not excluded confounding (healthy-user bias, reverse causation). Suggestive, not established."
+G4,Animal-proven,Very low certainty for humans,"Reproducible lifespan or healthspan extension in mammals (often the NIA Interventions Testing Program), with no adequate human outcome trial. Unlimited animal data cannot make a human claim certain."
+G5,Early / preclinical,Very low certainty,"The best evidence is invertebrate, cell-culture, mechanistic, or a small uncontrolled early human study. Biologically interesting, humanly unproven."
+G6,Contested or refuted,Moderate to high certainty of no benefit,"Good human evidence points to no effect or to harm, or a once-promising claim failed in human trials. This is a real finding, reported as plainly as a positive one."
+G7,Unsupported,Insufficient evidence to assess,"Not enough credible evidence to judge the specific claim, or the claim sits far above the evidence behind it: anecdote, mechanism, or marketing sold as proof."
