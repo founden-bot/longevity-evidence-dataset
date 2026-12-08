@@ -12,8 +12,8 @@ Everything here is the same data the site's pages are built from, exported as pl
 | [`data/human-trials.csv`](data/human-trials.csv) | 354 | Completed human trials per intervention: design, population, participants, dose, duration, the trial's own primary endpoint, whether it met it, and a PubMed or registry link |
 | [`data/grades.csv`](data/grades.csv) | 7 | What each grade means, from G1 (proven in people on outcomes that matter) to G7 |
 | [`data/self-order-blood-test-prices.csv`](data/self-order-blood-test-prices.csv) | 17 | Listed prices for ApoB, Lp(a), HbA1c, hs-CRP, CBC plus CMP (the PhenoAge set) and vitamin D tests at US self-order labs, with the date each price was read and what it covers |
-| [`data/twelve-month-costs.csv`](data/twelve-month-costs.csv) | 27 | What a full year of each goal costs at each US provider (ApoB and Lp(a), biological age, GLP-1, testosterone, rapamycin or metformin, NAD+), ranked lowest first, with the provider's own discount code and the states it serves |
-| [`data/lab-and-telehealth-prices.csv`](data/lab-and-telehealth-prices.csv) | 79 | Every price those years are built from, in the provider's own words, with the page it was read on and the date |
+| [`data/twelve-month-costs.csv`](data/twelve-month-costs.csv) | 28 | What a full year of each goal costs at each US provider (ApoB and Lp(a), biological age, GLP-1, testosterone, rapamycin or metformin, NAD+), ranked lowest first, with the provider's own discount code and the states it serves |
+| [`data/lab-and-telehealth-prices.csv`](data/lab-and-telehealth-prices.csv) | 82 | Every price those years are built from, in the provider's own words, with the page it was read on and the date |
 
 ## How the grades work
 
