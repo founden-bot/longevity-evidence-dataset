@@ -12,8 +12,8 @@ Everything here is the same data the site's pages are built from, exported as pl
 | [`data/human-trials.csv`](data/human-trials.csv) | 354 | Completed human trials per intervention: design, population, participants, dose, duration, the trial's own primary endpoint, whether it met it, and a PubMed or registry link |
 | [`data/grades.csv`](data/grades.csv) | 7 | What each grade means, from G1 (proven in people on outcomes that matter) to G7 |
 | [`data/self-order-blood-test-prices.csv`](data/self-order-blood-test-prices.csv) | 17 | Listed prices for ApoB, Lp(a), HbA1c, hs-CRP, CBC plus CMP (the PhenoAge set) and vitamin D tests at US self-order labs, with the date each price was read and what it covers |
-| [`data/twelve-month-costs.csv`](data/twelve-month-costs.csv) | 23 | What a full year of each goal costs at each US provider (ApoB and Lp(a), biological age, GLP-1, testosterone, rapamycin or metformin, NAD+), ranked lowest first, with the provider's own discount code and the states it serves |
-| [`data/lab-and-telehealth-prices.csv`](data/lab-and-telehealth-prices.csv) | 68 | Every price those years are built from, in the provider's own words, with the page it was read on and the date |
+| [`data/twelve-month-costs.csv`](data/twelve-month-costs.csv) | 27 | What a full year of each goal costs at each US provider (ApoB and Lp(a), biological age, GLP-1, testosterone, rapamycin or metformin, NAD+), ranked lowest first, with the provider's own discount code and the states it serves |
+| [`data/lab-and-telehealth-prices.csv`](data/lab-and-telehealth-prices.csv) | 79 | Every price those years are built from, in the provider's own words, with the page it was read on and the date |
 
 ## How the grades work
 
@@ -40,12 +40,12 @@ Prices are list prices as each seller showed them on the date in `price_read`, b
 
 The lowest year for each goal today, with every option ranked on its page:
 
-- [ApoB and Lp(a)](https://longevityfrontier.co/labs/cost-calculator/heart): $163.95 at Ulta Lab Tests, 4 providers ranked
-- [Biological age](https://longevityfrontier.co/labs/cost-calculator/bioage): $132.56 at Ulta Lab Tests, 4 providers ranked
-- [GLP-1 (semaglutide, tirzepatide)](https://longevityfrontier.co/labs/cost-calculator/glp1): $1,151.85 at Nu Image Medical, 7 providers ranked
-- [Testosterone (TRT, enclomiphene)](https://longevityfrontier.co/labs/cost-calculator/trt): $1,112.70 at Strut Health, 3 providers ranked
-- [Rapamycin or metformin](https://longevityfrontier.co/labs/cost-calculator/longevity-rx): $1,375.80 at HealthRX, 2 providers ranked
-- [NAD+](https://longevityfrontier.co/labs/cost-calculator/nad): $1,203 at Nu Image Medical, 3 providers ranked
+- [ApoB and Lp(a)](https://longevityfrontier.co/labs/cost-calculator/heart): $163.95 at Ulta Lab Tests, 4 options ranked
+- [Biological age](https://longevityfrontier.co/labs/cost-calculator/bioage): $132.56 at Ulta Lab Tests, 4 options ranked
+- [GLP-1 (semaglutide, tirzepatide)](https://longevityfrontier.co/labs/cost-calculator/glp1): $1,151.85 at Nu Image Medical, 8 options ranked
+- [Testosterone (TRT, enclomiphene)](https://longevityfrontier.co/labs/cost-calculator/trt): $1,112.70 at Strut Health, 5 options ranked
+- [Rapamycin or metformin](https://longevityfrontier.co/labs/cost-calculator/longevity-rx): $1,375.80 at HealthRX, 2 options ranked
+- [NAD+](https://longevityfrontier.co/labs/cost-calculator/nad): $1,203 at Nu Image Medical, 4 options ranked
 
 The interactive version re-ranks by state and budget: [Longevity lab & telehealth cost calculator](https://longevityfrontier.co/labs/cost-calculator). Every price with the provider's own words is in the [price index](https://longevityfrontier.co/labs/price-index), also served as [JSON](https://longevityfrontier.co/data/longevity-prices.json) and [Markdown](https://longevityfrontier.co/data/longevity-prices.md).
 
