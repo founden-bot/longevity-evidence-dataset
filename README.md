@@ -1,6 +1,6 @@
 # Longevity evidence dataset
 
-Open data from [Longevity Review](https://longevityfrontier.co): how strong the human evidence is for 55 longevity interventions, every completed human trial behind each grade, and what the blood tests that track the actionable markers cost to order yourself in the United States.
+Open data from [Longevity Review](https://longevityfrontier.co): how strong the human evidence is for 55 longevity interventions, every completed human trial behind each grade, what the blood tests that track the actionable markers cost to order yourself in the United States, and what a full year of testing or telehealth treatment costs at each provider.
 
 Everything here is the same data the site's pages are built from, exported as plain CSV so you can sort it, chart it or join it to your own.
 
@@ -12,6 +12,8 @@ Everything here is the same data the site's pages are built from, exported as pl
 | [`data/human-trials.csv`](data/human-trials.csv) | 354 | Completed human trials per intervention: design, population, participants, dose, duration, the trial's own primary endpoint, whether it met it, and a PubMed or registry link |
 | [`data/grades.csv`](data/grades.csv) | 7 | What each grade means, from G1 (proven in people on outcomes that matter) to G7 |
 | [`data/self-order-blood-test-prices.csv`](data/self-order-blood-test-prices.csv) | 17 | Listed prices for ApoB, Lp(a), HbA1c, hs-CRP, CBC plus CMP (the PhenoAge set) and vitamin D tests at US self-order labs, with the date each price was read and what it covers |
+| [`data/twelve-month-costs.csv`](data/twelve-month-costs.csv) | 23 | What a full year of each goal costs at each US provider (ApoB and Lp(a), biological age, GLP-1, testosterone, rapamycin or metformin, NAD+), ranked lowest first, with the provider's own discount code and the states it serves |
+| [`data/lab-and-telehealth-prices.csv`](data/lab-and-telehealth-prices.csv) | 68 | Every price those years are built from, in the provider's own words, with the page it was read on and the date |
 
 ## How the grades work
 
@@ -31,6 +33,21 @@ Prices are list prices as each seller showed them on the date in `price_read`, b
 - [HSA and FSA eligible blood tests](https://longevityfrontier.co/labs/hsa-fsa-blood-tests)
 - [Function Health alternatives](https://longevityfrontier.co/labs/function-health-alternatives) and [InsideTracker alternatives](https://longevityfrontier.co/labs/insidetracker-alternatives)
 - [Ordering blood tests without a doctor](https://longevityfrontier.co/labs/order-blood-tests-without-a-doctor)
+
+## What a year costs
+
+`twelve-month-costs.csv` adds up a full year for each goal: the first month at its own price, the renewals, one-time fees and, for a telehealth program, the blood tests a safe start needs where the clinic does not include them (at self-order lab prices). Lab goals assume a baseline draw and one recheck. Telehealth programs use each clinic's lowest-priced plan where it lists one. Prices are list prices read on 8 December 2026, before any code.
+
+The lowest year for each goal today, with every option ranked on its page:
+
+- [ApoB and Lp(a)](https://longevityfrontier.co/labs/cost-calculator/heart): $163.95 at Ulta Lab Tests, 4 providers ranked
+- [Biological age](https://longevityfrontier.co/labs/cost-calculator/bioage): $132.56 at Ulta Lab Tests, 4 providers ranked
+- [GLP-1 (semaglutide, tirzepatide)](https://longevityfrontier.co/labs/cost-calculator/glp1): $1,151.85 at Nu Image Medical, 7 providers ranked
+- [Testosterone (TRT, enclomiphene)](https://longevityfrontier.co/labs/cost-calculator/trt): $1,112.70 at Strut Health, 3 providers ranked
+- [Rapamycin or metformin](https://longevityfrontier.co/labs/cost-calculator/longevity-rx): $1,375.80 at HealthRX, 2 providers ranked
+- [NAD+](https://longevityfrontier.co/labs/cost-calculator/nad): $1,203 at Nu Image Medical, 3 providers ranked
+
+The interactive version re-ranks by state and budget: [Longevity lab & telehealth cost calculator](https://longevityfrontier.co/labs/cost-calculator). Every price with the provider's own words is in the [price index](https://longevityfrontier.co/labs/price-index), also served as [JSON](https://longevityfrontier.co/data/longevity-prices.json) and [Markdown](https://longevityfrontier.co/data/longevity-prices.md).
 
 Disclosure: Longevity Review earns a referral commission from some of the sellers listed here when a reader buys through the site's links. Which sellers and tests the site links is decided by its published evidence bar, never by commission, and the CSV lists the prices as read whether or not the seller pays us.
 
